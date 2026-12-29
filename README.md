@@ -293,6 +293,10 @@ Please report vulnerabilities privately through
 [GitHub security advisories](https://github.com/Mahan-Imanian/netcheck/security/advisories/new),
 not as public issues. See [SECURITY.md](SECURITY.md).
 
+## Support Netcheck
+
+Netcheck is free to use. If it helps you, you can support its development through [GitHub Sponsors](https://github.com/sponsors/Mahan-Imanian) or [Buy Me a Coffee](https://buymeacoffee.com/mahan.imanian).
+
 ## License and acknowledgements
 
 Netcheck is released under the [MIT License](LICENSE).
